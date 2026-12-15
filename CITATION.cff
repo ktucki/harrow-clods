@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "harrow-clods: disc lag and primary clod analysis for a power harrow rotor with a compliant tine disc coupling"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+authors:
+  - family-names: Tucki
+    given-names: Karol
+    orcid: "https://orcid.org/0000-0001-7340-4100"
+    affiliation: "Warsaw University of Life Sciences – SGGW"
